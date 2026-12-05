@@ -5,5 +5,4 @@
 
 <a href="https://cloud.tencent.com/developer/article/2505540">模型上下文协议（MCP）-腾讯云开发者社区-腾讯云</a>
 
-<a href="https://pattern.swarma.org/wechat_article/4563">奇异值分解（SVD）｜集智百科</a>
-
+<a href="https://zsjunai.github.io/history-of-ai/">AI历史</a>
